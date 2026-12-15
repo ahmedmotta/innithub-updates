@@ -1,0 +1,34 @@
+{
+  "product": "innohub",
+  "format": 1,
+  "version": "3.1.0",
+  "released": "2026-12-15",
+  "min_version": "3.0.0",
+  "critical": false,
+  "notes": {
+    "en": "Remote access from Settings: a Cloudflare Tunnel run by the server, or a direct connection with your own certificate. Signed updates with automatic rollback. Asset checks, maintenance history and the asset movements page. Messages to employees from technicians. Linux: server screen and the local name innohub.local.",
+    "ar": "الوصول من خارج المكتب من الإعدادات: نفق Cloudflare يشغّله السيرفر، أو اتصال مباشر بشهادتك. تحديثات موقّعة مع رجوع تلقائي عند الفشل. فحص الأصول وسجل الصيانة وصفحة حركة الأصول. رسائل للموظفين من الفنيين. على لينكس: شاشة السيرفر والاسم المحلي."
+  },
+  "files": {
+    "linux": {
+      "name": "innohub-server-3.1.0-linux-x64.tar.gz",
+      "sha256": "4463c074116fb44721c01e8dfe1a08c631d06607996f6f41acee01a2728a161f",
+      "size": 31859734
+    },
+    "windows": {
+      "name": "InnovationServerSetup-3.1.0.exe",
+      "sha256": "33ed01eb3c0a90c74007de597b1b009a07a027c1c6721bb70a2bb402237a7b54",
+      "size": 54789226
+    },
+    "client": {
+      "name": "InnovationClientSetup-3.1.0.exe",
+      "sha256": "6138e662b020232283107b81da77e29a4b8d291742d79f69d142bff372766b3e",
+      "size": 24646624
+    },
+    "agent": {
+      "name": "InnovationAgentSetup-3.1.0.exe",
+      "sha256": "3c76cb54dab59d175ee05d2bf51376cdbabcc1afcd8dc3661c966ae8d8cc2879",
+      "size": 24661356
+    }
+  }
+}
