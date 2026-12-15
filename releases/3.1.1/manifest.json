@@ -1,0 +1,19 @@
+{
+  "product": "innohub",
+  "format": 1,
+  "version": "3.1.1",
+  "released": "2026-12-15",
+  "min_version": "3.1.0",
+  "critical": false,
+  "notes": {
+    "en": "Check lists per asset type: a check goes item by item (for a laptop: screen, keyboard, touchpad, speakers, microphone, camera, disk, battery, charger, ports, Wi-Fi, body), with problems shown in the history, the movements page and Excel. innohub update from the command line. Automatic updates stay inside their night window.",
+    "ar": "قائمة فحص لكل نوع أصل: الفحص يتم بندًا بندًا (للابتوب: الشاشة ولوحة المفاتيح ولوحة اللمس والسماعات والميكروفون والكاميرا والهارد والبطارية والشاحن والمنافذ والواي فاي والهيكل)، والأعطال تظهر في سجل الأصل وصفحة الحركة وملف الإكسل. أمر تحديث من سطر الأوامر. التحديث التلقائي يتم في وقته الليلي فقط."
+  },
+  "files": {
+    "linux": {
+      "name": "innohub-server-3.1.1-linux-x64.tar.gz",
+      "sha256": "1e34cd21c7f3c6b3511ffa2ceb8170a14d097ed79e5a831dee809efec87845a7",
+      "size": 31901251
+    }
+  }
+}
