@@ -1,34 +1,34 @@
 {
   "product": "innohub",
   "format": 1,
-  "version": "3.2.0",
-  "released": "2026-12-15",
+  "version": "3.3.0",
+  "released": "2026-12-16",
   "min_version": "3.1.0",
   "critical": false,
   "notes": {
-    "en": "Two-step sign-in: codes from an authenticator app after the password, recovery codes, and a policy that can require it for admins, managers or the whole IT team. Exit permits: a printed pass with a QR code and a barcode that the gate guard scans with a phone to record each asset going out and coming back, with a daily reminder for late returns. PC health: enrolled Windows PCs report their disks, battery, camera, microphone, speakers, keyboard, touchpad, Wi-Fi and Bluetooth; the check list fills itself from it, and managers get an alert when a disk starts failing. Asset tags of any length fit 50x25 labels, a restore on a new server keeps two-step sign-in, and tab bars fit phone screens.",
-    "ar": "التحقق بخطوتين: كود من تطبيق المصادقة بعد كلمة المرور مع أكواد استرداد، ويمكن جعله إجباريًا لمديري النظام أو للمديرين أو لكل فريق تقنية المعلومات. تصاريح الخروج: تصريح مطبوع عليه كود وباركود يمسحه أمن البوابة بالموبايل ليسجل خروج كل أصل ورجوعه، مع تذكير يومي بالأصول المتأخرة. حالة الأجهزة: أجهزة ويندوز المسجلة ترسل حالة الهارد والبطارية والكاميرا والميكروفون والسماعات ولوحة المفاتيح ولوحة اللمس والواي فاي والبلوتوث، فتمتلئ منها قائمة الفحص، ويصل تنبيه للمديرين عند بداية عطل في هارد. رقم الأصل يناسب ملصق ٥٠×٢٥ مهما طال، والاسترجاع على سيرفر جديد يحتفظ بالتحقق بخطوتين، وشرائط التبويب تناسب شاشة الموبايل."
+    "en": "Branches: a company with several sites adds its branches in Settings. Employees, PCs, locations, assets, tickets, exit permits and stocktaking are filed by branch, a picker in the top bar narrows every page to one branch, and every branch has its own enrollment key and can have its own gate PIN. Tickets go to the IT staff of the branch first. A member of the IT team is moved to another branch in one step, with a history of every move, and every member has a job title. Licenses now count IT accounts in total, the manager included, and branches per company: Pro is 7 accounts and 2 branches. The word technician is replaced by IT team and IT staff everywhere.",
+    "ar": "الفروع: الشركة التي تعمل من أكثر من موقع تضيف فروعها من الإعدادات، فيُقسَّم الموظفون والأجهزة والمواقع والأصول والتذاكر وتصاريح الخروج والجرد حسب الفرع، واختيار الفرع من أعلى الصفحة يحصر كل الصفحات عليه، ولكل فرع مفتاح تسجيل خاص ويمكن أن يكون له رقم بوابة خاص. تذاكر كل فرع تذهب أولًا لموظفي تقنية المعلومات فيه. نقل عضو من الفريق لفرع آخر يتم في خطوة واحدة مع سجل بكل نقل، ولكل عضو مسمى وظيفي. الترخيص يحسب الآن حسابات الفريق إجمالًا شاملة المدير وعدد الفروع لكل شركة: الاحترافي ٧ حسابات وفرعان. وكلمة فني استُبدلت بفريق تقنية المعلومات في كل مكان."
   },
   "files": {
     "linux": {
-      "name": "innohub-server-3.2.0-linux-x64.tar.gz",
-      "sha256": "c2d97b737a83e89801e3a176447418c65566e0bb6464c81f524c31a1ccfed0a9",
-      "size": 32198338
+      "name": "innohub-server-3.3.0-linux-x64.tar.gz",
+      "sha256": "b58b8a9b19e3af742e437459efb3c9c154119fa39a6b88d12ff7109b85080fe1",
+      "size": 32351554
     },
     "windows": {
-      "name": "InnovationServerSetup-3.2.0.exe",
-      "sha256": "41cf7b000be84a514090f79889e3a92b0e60008989a1ae1d70d3fa58aa67174e",
-      "size": 54921974
+      "name": "InnovationServerSetup-3.3.0.exe",
+      "sha256": "ad5e393ffdb7261af0b6fa11a4753e21056859e72a014403afb9b9d58c5d8fcb",
+      "size": 54991911
     },
     "client": {
-      "name": "InnovationClientSetup-3.2.0.exe",
-      "sha256": "0f95b970e2a125aed47a51a25f455d9e34bd69a5bd52325b3d6e22699b511ec0",
-      "size": 24652584
+      "name": "InnovationClientSetup-3.3.0.exe",
+      "sha256": "ec22869401c98fc3d6d760148b9d337b6775dd597c64c0dd8db63119c94147ea",
+      "size": 24662091
     },
     "agent": {
-      "name": "InnovationAgentSetup-3.2.0.exe",
-      "sha256": "d3334d842083bc548023b5cff609737a684afb12b55daeefcb0acf0a6ebde81c",
-      "size": 24667798
+      "name": "InnovationAgentSetup-3.3.0.exe",
+      "sha256": "c926749b31864e9f4727cba4f0a418e9c2922dc1c1cb326f653ab820a9cb8796",
+      "size": 24674711
     }
   }
 }
